@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "iii",
+    "isi",
+    "iii"
+  ],
+  "key": {
+    "i": [
+      "minecraft:gold_ingot"
+    ],
+    "s": [
+      "minecraft:cooked_beef"
+    ]
+  },
+  "result": "atoq:golden_steak"
+}

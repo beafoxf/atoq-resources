@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "atoq",
+	"version": "${version}",
+	"name": "Atoq Resources",
+	"description": "The Atoq resources mod adds many simple and useful items and textures to be used on the Atoqai SMP",
+	"authors": [
+		"Bea foxf",
+		"Finallyd"
+	],
+	"contact": {
+		"homepage": "https://discord.gg/Nw9xWuyKuU",
+		"sources": "https://discord.gg/Nw9xWuyKuU"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/atoq/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"atoq.atoq.AtoqResources"
+		],
+		"client": [
+			"atoq.atoq.AtoqResourcesClient"
+		],
+		"fabric-datagen": [
+			"atoq.atoq.AtoqResourcesDataGenerator"
+		]
+	},
+	"mixins": [
+		"atoq.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "iii",
+    "ipi",
+    "iii"
+  ],
+  "key": {
+    "i": [
+      "minecraft:gold_ingot"
+    ],
+    "p": [
+      "minecraft:pufferfish"
+    ]
+  },
+  "result": "atoq:golden_pufferfish"
+}
